@@ -1,6 +1,6 @@
 # ROADMAP (generated)
 
-_Last sync: 2026-12-29T22:02:33.900Z_
+_Last sync: 2026-12-30T23:50:23.743Z_
 
 This file is generated from GitHub Issues. Edit the issues (labels: `roadmap`, `todo`) — not this file.
 
